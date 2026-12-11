@@ -1,0 +1,16 @@
+{
+  "name": "vmeyet",
+  "description": "vmeyet's Claude Code plugins.",
+  "owner": { "name": "vmeyet" },
+  "plugins": [
+    {
+      "name": "vt-mermaid",
+      "description": "Mermaid diagrams in Claude's replies drawn as text.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/vmeyet/vt-mermaid.git",
+        "path": "claude-plugin"
+      }
+    }
+  ]
+}
