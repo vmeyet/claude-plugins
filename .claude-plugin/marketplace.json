@@ -11,6 +11,15 @@
         "url": "https://github.com/vmeyet/vt-mermaid.git",
         "path": "claude-plugin"
       }
+    },
+    {
+      "name": "mrk",
+      "description": "Markdown files Claude names opened in a side pane, drawn by mrk.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/vmeyet/mrk-cli.git",
+        "path": "claude-plugin"
+      }
     }
   ]
 }
